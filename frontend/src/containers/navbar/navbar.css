@@ -1,0 +1,24 @@
+.navbar {
+    display: flex;                  /* turn on flexbox */
+    align-items: center;            /* vertical centering */
+    padding: 16px 32px;             /* grab these numbers from figma */
+    background-color: #fff;     /* from figma */
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navbar-item a {
+    text-decoration: none;          /* gets rid of underline */
+    color: #111;                    /* your Figma’s text color */
+    font-size: 16px;                /* from Figma */
+    font-weight: 500;               /* from Figma */
+}
+.navbar-item a:hover {
+    color: #0a66c2;                 /* your hover color from Figma */
+}

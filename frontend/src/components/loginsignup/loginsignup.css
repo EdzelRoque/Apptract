@@ -1,0 +1,27 @@
+.login-signup {
+  display: flex;           /* flex row */
+  gap: 16px;               /* space between buttons (copy from Figma) */
+  align-items: center;     /* vertical center */
+}
+
+/* 2) Shared button reset */
+.login-signup button {
+  font-size: 14px;         /* from Figma */
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* 3) Log In button style */
+.login-signup__login {
+  background: transparent;
+  border: 1px solid #111;  /* your brand text color */
+  color: #111;
+}
+
+/* 4) Sign Up button style */
+.login-signup__signup {
+  background: orange;      /* from Figma */
+  border: none;
+  color: white;
+}

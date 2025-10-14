@@ -1,0 +1,8 @@
+export { default as About } from './about/About'
+export { default as Comparison } from './comparison/Comparison'
+export { default as CTA } from './cta/CTA'
+export { default as Features } from './features/Features'
+export { default as Footer } from './footer/Footer'
+export { default as Hero } from './hero/Hero'
+export { default as HowItWorks } from './howitworks/HowItWorks'
+export { default as Navbar } from './navbar/Navbar'
